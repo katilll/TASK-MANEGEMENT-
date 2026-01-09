@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PARTICLE BACKGROUND -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- HERO DASHBOARD -->
+  <section class="hero">
+    <div class="hero-header">
+      <div class="logo">
+        <div class="logo-icon">✓</div>
+        <div>
+          <h1>Task Dashboard</h1>
+          <p id="heroSubtitle">Overview of all tasks</p>
+        </div>
+      </div>
+
+      <nav class="hero-nav">
+        <span class="active" onclick="showOverview(this)">Overview</span>
+        <span onclick="showTasks(this)">Tasks</span>
+        <span onclick="showDeadlines(this)">Deadlines</span>
+        <span onclick="showCompleted(this)">Completed</span>
+      </nav>
+    </div>
+
+    <!-- DYNAMIC CONTENT -->
+    <div id="heroContent" class="stats"></div>
+  </section>
+
+  <!-- ADD TASK -->
+  <div class="container">
+    <h2>Add New Task</h2>
+
+    <input type="text" id="title" placeholder="Task Title">
+    <textarea id="description" placeholder="Task Description"></textarea>
+    <input type="date" id="date">
+
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

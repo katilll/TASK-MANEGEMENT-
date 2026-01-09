@@ -1,0 +1,159 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* PARTICLE CANVAS */
+#particleCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, #f2f1ff, #ebe9ff);
+}
+
+/* BODY */
+body {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* HERO */
+.hero {
+  background: radial-gradient(circle at top, #1f2147, #0b0d1a);
+  padding: 30px;
+  border-radius: 28px;
+  box-shadow: 0 35px 90px rgba(106, 90, 205, 0.35);
+  margin-bottom: 40px;
+}
+
+/* HEADER */
+.hero-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.logo-icon {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(135deg, #6a5acd, #8b5cf6);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.logo h1 {
+  color: white;
+}
+
+.logo p {
+  color: #c7c8ff;
+  font-size: 13px;
+}
+
+/* NAV */
+.hero-nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hero-nav span {
+  color: #cfd0ff;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 14px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.hero-nav span:hover,
+.hero-nav .active {
+  background: rgba(106, 90, 205, 0.3);
+  color: white;
+}
+
+/* HERO CONTENT */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 22px;
+  color: white;
+}
+
+/* TASK CREATOR */
+.container {
+  background: white;
+  max-width: 420px;
+  margin: auto;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(106, 90, 205, 0.25);
+}
+
+.container h2 {
+  margin-bottom: 15px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #d8d6ff;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #6a5acd, #8b5cf6);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .hero-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-nav {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  .hero-nav span {
+    flex-shrink: 0;
+    font-size: 13px;
+  }
+}
